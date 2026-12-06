@@ -228,7 +228,7 @@ The administrative panel displays the registered users:
 
 The screenshot below shows successful access to the administrative panel after modifying the user's role.
 
-![Administrative Panel](screenshots/admin-panel.png)
+![Administrative Panel](screenshots/admin-panellll.png)
 
 ### Step 5: Delete the Target User
 
