@@ -143,7 +143,7 @@ The screenshot below shows the administrative panel accessible after modifying t
 
 The panel displays the registered users, including `wiener` and `carlos`, along with their respective Delete options.
 
-![Administrative Panel](screenshots/admin-panel.png)
+![Administrative Panel](screenshots/admin-panelll.png)
 
 ### Step 3: Delete the Target User
 
