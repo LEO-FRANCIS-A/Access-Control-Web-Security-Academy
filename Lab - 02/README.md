@@ -118,7 +118,7 @@ This confirmed that the administrative interface exposed privileged user-managem
 
 The screenshot below shows the administrative panel accessed through the discovered unpredictable URL.
 
-![Admin Panel](screenshots/admin-panel.png)
+![Admin Panel](screenshots/admin-panell.png)
 
 ### Step 4: Delete the Target User
 
@@ -138,7 +138,7 @@ The lab was successfully completed.
 
 The screenshot below confirms the successful deletion of the user `carlos` and completion of the lab.
 
-![Lab Solved](screenshots/lab-solved.png)
+![Lab Solved](screenshots/lab-solvedd.png)
 
 ## 4. Technical Concepts Learned
 
