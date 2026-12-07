@@ -244,18 +244,6 @@ The screenshot below shows the corrected request, with the administrative endpoi
 
 ![Corrected Deletion Request](screenshots/04-corrected-deletion-request.png)
 
-### Step 7: Lab Solved
-
-The application successfully processed the deletion request and removed the user `carlos`.
-
-The lab displayed the successful completion notification:
-
-**Congratulations, you solved the lab!**
-
-### Screenshot: Lab Solved
-
-![Lab Solved](screenshots/05-lab-solved.png)
-
 ## 5. Understanding What Happened Behind the Scenes
 
 The vulnerability involved inconsistent URL interpretation between the front-end security system and the backend application.
