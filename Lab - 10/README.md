@@ -69,7 +69,8 @@ This revealed a potential sensitive information disclosure vulnerability.
 
 **Screenshot – Inspecting Wiener's Account Response**
 
-![Wiener Account Response](screenshots/Screenshot_09-Dec_14-00-21_4688.png)
+![Wiener Account Response]()
+screenshots/Screenshot_09-Dec_14-03-29_13434.png
 
 ### 3. Identifying the Vulnerable User ID Parameter
 
@@ -119,7 +120,8 @@ This meant that I could retrieve the administrator's password without knowing it
 
 **Screenshot – Extracting Administrator Password Through Burp Repeater**
 
-![Administrator Password Disclosure](screenshots/Screenshot_09-Dec_14-02-49_6995.png)
+![Administrator Password Disclosure](screenshots/Screenshot_09-Dec_14-01-35_13311.png)
+
 
 ### 5. Accessing the Administrator Account
 
@@ -145,7 +147,7 @@ The presence of the administrative functionality confirmed that I had successful
 
 **Screenshot – Admin Panel and Registered Users**
 
-![Admin Panel](screenshots/Screenshot_09-Dec_14-01-35_13311.png)
+![Admin Panel](screenshots/Screenshot_09-Dec_14-02-49_6995.png)
 
 ### 7. Verifying Account Access and Deleting Carlos
 
@@ -155,7 +157,8 @@ The response confirmed that the application was returning account-specific infor
 
 **Screenshot – Accessing Carlos's Account Information**
 
-![Carlos Account Response](screenshots/Screenshot_09-Dec_14-03-10_17607.png)
+![Carlos Account Response](screenshots/Screenshot_09-Dec_14-00-21_4688.png)
+
 
 Finally, I returned to the Admin Panel and clicked the **Delete** option associated with the `carlos` account.
 
@@ -167,7 +170,7 @@ The lab displayed the confirmation:
 
 **Screenshot – Successful Lab Completion**
 
-![Lab Solved](screenshots/Screenshot_09-Dec_14-03-29_13434.png)
+![Lab Solved](screenshots/Screenshot_09-Dec_14-03-10_17607.png)
 
 ---
 
