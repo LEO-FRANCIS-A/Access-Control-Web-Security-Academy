@@ -69,8 +69,8 @@ This revealed a potential sensitive information disclosure vulnerability.
 
 **Screenshot – Inspecting Wiener's Account Response**
 
-![Wiener Account Response]()
-screenshots/Screenshot_09-Dec_14-03-29_13434.png
+![Wiener Account Response](screenshots/Screenshot_09-Dec_14-03-29_13434.png)
+
 
 ### 3. Identifying the Vulnerable User ID Parameter
 
