@@ -308,11 +308,13 @@ These notes serve as an additional learning resource and help reinforce the conc
 - Each set of notes focuses on the concepts and techniques explored in that particular lab.
 - The notes provide a way to revise the vulnerability without having to repeat the entire practical exercise.
 
-### 📚 Consolidated Access Control Notes — Coming Soon
+### 📚 Consolidated Access Control Notes
 
-I also plan to combine all the handwritten notes into **one consolidated PDF**.
+Alongside the individual handwritten notes, I've combined my Access Control study material into **one consolidated PDF**.
 
-The PDF will cover:
+This document brings together the concepts and practical knowledge covered throughout my Access Control learning journey.
+
+The PDF includes:
 
 - Access Control fundamentals.
 - Important concepts and vulnerability categories.
@@ -320,9 +322,17 @@ The PDF will cover:
 - Exploitation techniques and request analysis.
 - Important observations and key takeaways.
 
-The goal is to create a single study resource containing the topics and practical labs covered throughout this learning journey.
+The goal is to have a single study resource that brings together the theoretical concepts and practical labs covered in this repository.
 
-**Status:** 🔄 In Progress — Consolidated PDF planned.
+<div align="center">
+
+### 📖 Access Control — Consolidated Notes
+
+[![Read PDF](https://img.shields.io/badge/READ-CONSOLIDATED%20NOTES-red?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/LEO-FRANCIS-A/Access-Control-Web-Security-Academy/blob/main/consolidated_notes.pdf)
+
+**Status:** 🟢 Available — PDF uploaded to the repository.
+
+</div>
 
 ---
 
