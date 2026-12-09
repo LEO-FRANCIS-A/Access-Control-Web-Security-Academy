@@ -138,8 +138,7 @@ For example, consider an administrative endpoint:
 @require_role("admin")
 def delete_user(user_id):
 
-    # Administrative operation
-    pass
+    pass # Administrative operation
 ```
 
 The example illustrates how an authorization requirement can be attached directly to a protected operation.
