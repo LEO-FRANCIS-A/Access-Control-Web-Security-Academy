@@ -336,6 +336,33 @@ The goal is to have a single study resource that brings together the theoretical
 
 ---
 
+## 🛡️ Access Control Prevention
+
+Understanding how to exploit Access Control vulnerabilities is important, but knowing how to prevent them is equally essential.
+
+This section focuses on the defensive side of Access Control, covering security principles, secure authorization practices, and techniques for preventing Broken Access Control vulnerabilities in web applications.
+
+Explore the prevention guide to understand how to:
+
+- Implement proper authorization mechanisms.
+- Apply the Principle of Least Privilege.
+- Enforce access restrictions on every request.
+- Prevent privilege escalation and unauthorized resource access.
+- Follow secure development practices.
+- Audit and test access control mechanisms.
+
+<div align="center">
+
+### 🔐 Learn How to Prevent Access Control Vulnerabilities
+
+[![Explore Prevention Guide](https://img.shields.io/badge/EXPLORE-ACCESS%20CONTROL%20PREVENTION-green?style=for-the-badge&logo=github)](https://github.com/LEO-FRANCIS-A/Access-Control-Web-Security-Academy/tree/main/Prevention)
+
+[📖 Read the Prevention Guide](https://github.com/LEO-FRANCIS-A/Access-Control-Web-Security-Academy/tree/main/Prevention)
+
+</div>
+
+---
+
 ## 🔬 Core Technical Areas
 
 This project explores the following concepts:
