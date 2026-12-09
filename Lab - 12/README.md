@@ -48,7 +48,7 @@ I selected the user `carlos` and initiated the upgrade process to understand how
 
 **Screenshot – Admin Role Management Interface**
 
-![Admin Role Management](./screenshots/01-admin-role-management.png)
+![Admin Role Management](screenshots/01-admin-role-management.png)
 
 ### 2. Intercepting and Analyzing the Request Using Burp Suite
 
@@ -80,7 +80,7 @@ This indicated that the application was checking authorization inconsistently ac
 
 **Screenshot – Role Upgrade Confirmation Page**
 
-![Role Upgrade Confirmation](./screenshots/02-role-upgrade-confirmation.png)
+![Role Upgrade Confirmation](screenshots/02-role-upgrade-confirmation.png)
 
 ### 4. Exploiting the Missing Access Control
 
@@ -105,7 +105,7 @@ I forwarded the modified request through Burp Suite Repeater.
 
 **Screenshot – Modified GET Request in Burp Suite Repeater**
 
-![Modified GET Request](./screenshots/03-modified-get-request.png)
+![Modified GET Request](screenshots/03-modified-get-request.png)
 
 ### 5. Testing the POST Request
 
@@ -125,7 +125,7 @@ The server returned a `302 Found` response and redirected the client to `/admin`
 
 **Screenshot – POST Request in Burp Suite Repeater**
 
-![POST Request](./screenshots/04-post-request.png)
+![POST Request](screenshots/04-post-request.png)
 
 ### 6. Verifying Successful Privilege Escalation
 
